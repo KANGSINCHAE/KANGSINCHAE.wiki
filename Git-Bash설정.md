@@ -2,6 +2,7 @@
 
 ### 사용자 설정
 $ git config --global user.name "User name"
+
 $ git config --global user.email "email"
 
 ### 편집기 설정
